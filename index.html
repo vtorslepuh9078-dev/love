@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Для самой любимой 💗</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe0ed, #fff4f8, #fce1ff);
+}
+
+/* Цветочный фон */
+.flowers {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    font-size: 35px;
+    opacity: .7;
+}
+
+.flower {
+    position: absolute;
+    animation: float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-20px) rotate(15deg);
+    }
+}
+
+/* Основное окно */
+.container {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 430px;
+    padding: 40px 25px;
+    text-align: center;
+    background: rgba(255,255,255,.8);
+    backdrop-filter: blur(12px);
+    border: 2px solid white;
+    border-radius: 30px;
+    box-shadow: 0 10px 40px #e99cbd55;
+}
+
+h1 {
+    color: #d65b91;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #a85c7d;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* Кнопка */
+button {
+    border: none;
+    border-radius: 30px;
+    padding: 15px 45px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #ff80ad, #ed5794);
+    cursor: pointer;
+    box-shadow: 0 5px 20px #ed579477;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* Результат */
+#result {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1s ease;
+}
+
+#result h2 {
+    color: #d64d89;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+/* Название фильма */
+.movie {
+    color: #d65b91;
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Таймкод */
+.timecode {
+    font-size: 35px;
+    font-weight: bold;
+    color: #e34f91;
+    letter-spacing: 3px;
+    margin: 20px 0;
+    text-shadow: 0 3px 12px #f4a8cb;
+}
+
+/* Сердечко */
+.heart {
+    font-size: 35px;
+    animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.25);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Цветочки -->
+<div class="flowers">
+    <span class="flower" style="top:5%;left:5%">🌸</span>
+    <span class="flower" style="top:15%;right:10%">🌷</span>
+    <span class="flower" style="top:45%;left:3%">🌼</span>
+    <span class="flower" style="bottom:10%;left:12%">🌺</span>
+    <span class="flower" style="bottom:8%;right:8%">🌸</span>
+    <span class="flower" style="top:70%;right:5%">🌷</span>
+    <span class="flower" style="top:30%;left:85%">🌼</span>
+    <span class="flower" style="bottom:40%;left:20%">💮</span>
+    <span class="flower" style="top:85%;left:45%">🌸</span>
+    <span class="flower" style="top:10%;left:50%">🌷</span>
+</div>
+
+<!-- Карточка -->
+<div class="container">
+
+    <div class="heart">💗</div>
+
+    <h1>Ты меня любишь?</h1>
+
+    <p>У меня есть для тебя кое-что особенное... 🥺</p>
+
+    <button onclick="showLove()">Да 💗</button>
+
+    <div id="result">
+
+        <h2>Я так и знал! 💞</h2>
+
+        <p>Ты — самое прекрасное, что есть в моей жизни 🌷</p>
+
+        <div class="movie">
+            🎬 Зверополис 2
+        </div>
+
+        <div class="timecode">
+            01:23:13
+        </div>
+
+        <p>Этот момент — особенный для нас 💗</p>
+
+        <div class="heart">❤️</div>
+
+    </div>
+
+</div>
+
+<script>
+function showLove() {
+    document.getElementById("result").style.display = "block";
+}
+</script>
+
+</body>
+</html>
